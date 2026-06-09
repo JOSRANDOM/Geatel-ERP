@@ -1,0 +1,30 @@
+{
+    "name": "geatel/central",
+    "description": "Central module — tenant management and database provisioning",
+    "authors": [
+        {
+            "name": "Joseph Mori",
+            "email": "josephmori28@gmail.com"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {
+
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\Central\\": "app/",
+            "Modules\\Central\\Database\\Factories\\": "database/factories/",
+            "Modules\\Central\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Modules\\Central\\Tests\\": "tests/"
+        }
+    }
+}

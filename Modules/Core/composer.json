@@ -1,0 +1,30 @@
+{
+    "name": "geatel/core",
+    "description": "Core module — tenant resolution, RBAC, users and roles",
+    "authors": [
+        {
+            "name": "Joseph Mori",
+            "email": "josephmori28@gmail.com"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {
+
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\Core\\": "app/",
+            "Modules\\Core\\Database\\Factories\\": "database/factories/",
+            "Modules\\Core\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Modules\\Core\\Tests\\": "tests/"
+        }
+    }
+}
